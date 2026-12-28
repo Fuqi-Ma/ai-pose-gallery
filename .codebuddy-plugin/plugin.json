@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-pose-gallery",
+  "version": "1.0.0",
+  "description": "接入 AI 姿势／服装／人像参考图库，随机或指定组合三张参考图，一键生成写真与角色设定卡",
+  "author": {
+    "name": "Fuqi-Ma",
+    "url": "https://github.com/Fuqi-Ma"
+  },
+  "homepage": "https://ai-pose-gallery.anhao.app/",
+  "repository": "https://github.com/anhao/ai-pose-gallery-zh",
+  "keywords": [
+    "pose",
+    "costume",
+    "portrait",
+    "photoshoot",
+    "character-sheet",
+    "mcp"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "AI 角色写真图库",
+          "en": "AI Pose Gallery Studio"
+        },
+        "description": {
+          "zh": "从 7,162+ 条姿势／服装／人像／角色卡参考里随机抽或按关键词挑选，自动组装生图提示词并生成写真成片。",
+          "en": "Pick or randomly draw poses, outfits, portraits and character sheets from a 7,162+ reference library, then generate a finished photoshoot image."
+        }
+      },
+      "connectors": [
+        {
+          "id": "ai-pose-gallery.ai-pose-gallery",
+          "name": "ai-pose-gallery",
+          "displayName": {
+            "zh": "AI 姿势图库",
+            "en": "AI Pose Gallery"
+          },
+          "provider": "ai-pose-gallery",
+          "description": {
+            "zh": "只读、免 API Key 的远程 MCP 服务：检索角色卡／姿势／服装／人像参考，查看缩略图，组装多图生图配方与角色设定卡提示词。",
+            "en": "Read-only, keyless remote MCP service: search character sheets, poses, costumes and portraits, preview thumbnails, and assemble multi-image generation recipes."
+          }
+        }
+      ]
+    }
+  }
+}
